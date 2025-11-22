@@ -55,7 +55,6 @@ composer create-project --prefer-dist laravel/laravel myshop
 ```
 
 ## Database
-
 Make sure that you've **created the database** in advance and added the configuration
 to the `.env` file in your application directory. Sometimes, using the .env file makes
 problems and you will get exceptions that the connection to the database failed. In that
